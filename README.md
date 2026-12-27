@@ -1,5 +1,3 @@
-# --gaderitika1-lab
-M.Sc. Computer Science Student | Python | AI/ML | Data Science
 # Hi, I'm Ritika Gade! 👋
 
 ### M.Sc. Computer Science Student | Aspiring Software Developer | AI & ML Enthusiast
